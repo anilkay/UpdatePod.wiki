@@ -1,6 +1,6 @@
 # Example Quay.Io  Usage
 ## Nginx-Test Deployment 
-`
+```
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -20,11 +20,11 @@ spec:
         image: quay.io/fedora/httpd-24:latest
         ports:
         - containerPort: 80
-`
+```
 
 
 ## Update Pod Configuration
-`
+```
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -53,4 +53,4 @@ spec:
               value: nginx-test
             - name: RESTART_INTERVAL_MINUTES
               value: "2"
-`
+```
