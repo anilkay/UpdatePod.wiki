@@ -5,6 +5,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: nginx-test
+  namespace: development
 spec:
   replicas: 1
   selector:
